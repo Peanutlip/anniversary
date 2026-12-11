@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090708">
+  <title>Two Years, A Million Memories ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <nav aria-label="Main navigation">
+      <a href="#memories">Memories</a>
+      <a href="#letter">My letter</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-glow"></div>
+      <p class="eyebrow"><span></span> A LITTLE SOMETHING FOR YOU <span></span></p>
+      <h1>Two years,<br><em>a million</em> memories.</h1>
+      <p class="hero-copy">For my favorite person, my <span class="red-text">baby</span>.<br>Every love story is special. I'm just glad ours is mine.</p>
+      <a class="outline-link" href="#gift">SCROLL TO YOUR SURPRISE <span>↓</span></a>
+      <div class="hero-heart">♥</div>
+    </section>
+
+    <section class="gift-section section" id="gift">
+      <div class="section-heading">
+        <h2>Something is waiting <em>for you.</em></h2>
+        <p>Take a little moment, baby. This is all for you.</p>
+      </div>
+      <button class="envelope-wrap" id="envelopeButton" type="button" aria-label="Open your letter">
+        <span class="envelope-hint" id="envelopeHint">TAP TO OPEN</span>
+        <span class="envelope">
+          <span class="envelope-back"></span>
+          <span class="letter-preview"><span>To my baby,</span><small>A little reminder of how loved you are...</small><b>♥</b></span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="wax-seal">♥</span>
+        </span>
+      </button>
+    </section>
+
+    <section class="memories-section section" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">THE LITTLE THINGS</p>
+        <h2>Our favorite <em>moments.</em></h2>
+        <p>Some memories deserve a place we can always come back to.</p>
+      </div>
+      <div class="photo-grid" id="photoGrid">
+        <button class="photo-card photo-tall" data-photo="1" type="button">
+          <img src="image/image1.jpg"> 
+          <span class="photo-overlay"><b>One of my favorite days</b></span>
+        </button>
+        <button class="photo-card" data-photo="2" type="button">
+          <img src="image/image2.jpg">
+          <span class="photo-overlay"><b>Your smile, always</b></span>
+        </button>
+        <button class="photo-card" data-photo="3" type="button">
+          <img src="image/image3.jpg">
+          <span class="photo-overlay"><b>Just us being us</b></span>
+        </button>
+        <button class="photo-card photo-wide" data-photo="4" type="button">
+          <img src="image/image4.jpg">
+          <span class="photo-overlay"><b>More memories to come</b></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="letter-card">
+        <div class="letter-mark">“</div>
+        <h2>To my <em>baby,</em></h2>
+        <div class="letter-body">
+          <p>Happy 2nd anniversary, baby! ❤️</p>
+          <p>Two years with you, and I'm still thankful that I get to call you mine. Thank you for being part of my life, for the memories we've made, and for all the little things you do that make me happy.</p>
+          <p>We've had beautiful moments and moments that tested us, but I'm grateful that we've continued to grow and learn together. I know we won't always have perfect days, but I hope we never stop choosing to understand each other, support each other, and make time for us.</p>
+          <p>I may not always find the perfect words to explain how much you mean to me, but I hope you feel it in the way I care for you. I look forward to more dates, more laughter, more pictures, more dates, and more ordinary days with you.</p>
+          <p>Thank you for these two wonderful years.</p>
+          <p class="signature">I love you, always my baby</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ending section">
+      <div class="ending-heart">♥</div>
+      <h2>Two years down.<br><em>Forever to go.</em></h2>
+      <p>Happy anniversary, baby.</p>
+      <a href="#home" class="back-top">BACK TO THE BEGINNING ↑</a>
+    </section>
+  </main>
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photo">×</button>
+    <img id="lightboxImage" src="" alt="Selected memory">
+  </div>
+  <audio id="ambientAudio" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
